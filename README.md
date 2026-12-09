@@ -3,10 +3,10 @@
 
 - 🌱 I’m currently learning **C++, Unreal Engine 5, Modding**
 
-- Here's my work! [https://justinfowler.journoportfolio.com/](https://justinfowler.journoportfolio.com/) **all of my games are playable in-browser!**
+- Here's my work! [https://justinfowler.journoportfolio.com/]([https://justinfowler.journoportfolio.com/](https://sites.google.com/view/justin-fowler/home?authuser=0)) **all of my games are playable in-browser!**
 
 - Contact me! **jfowler3169@gmail.com**
 
-- Some of my favorite games are **Rainbow Six Siege,Valorant, Beyond all reason, Ark survival evolved, and Minecraft**
+- Some of my favorite games are **Rainbow Six Siege,Valorant, Beyond All Reason, Ark Survival Evolved, Minecraft, and Deadlock**
 
 [![My Skills](https://skillicons.dev/icons?i=cs,cpp,github,notion,vscode,rider,unity,unreal&theme=dark)](https://skillicons.dev)
