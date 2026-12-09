@@ -3,7 +3,7 @@
 
 - 🌱 I’m currently learning **C++, Unreal Engine 5, Modding**
 
-- Here's my work! [[https://justinfowler.journoportfolio.com/](https://sites.google.com/view/justin-fowler/home?authuser=0)]([https://justinfowler.journoportfolio.com/](https://sites.google.com/view/justin-fowler/home?authuser=0)) **all of my games are playable in-browser!**
+- Here's my work! ([https://justinfowler.journoportfolio.com/](https://sites.google.com/view/justin-fowler/home?authuser=0)) **all of my games are playable in-browser!**
 
 - Contact me! **jfowler3169@gmail.com**
 
